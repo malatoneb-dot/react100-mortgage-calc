@@ -1,1 +1,39 @@
-/* Add your custom css here */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+input, select, button {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+button {
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#output {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+table {
+  margin-top: 20px;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #f5f5f5;
+}
